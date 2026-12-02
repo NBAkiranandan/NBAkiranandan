@@ -8,7 +8,7 @@
   </a>
 </p>
 <p align="center">
-  <a href="https://akiranandan-portfolio.vercel.app/">
+  <a href="https://akiranandan.cv/">
     <img src="https://img.shields.io/badge/🚀_View_Live_Portfolio-00C896?style=for-the-badge" alt="Live Portfolio" />
   </a>
 </p>
