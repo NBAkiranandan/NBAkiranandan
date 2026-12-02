@@ -7,6 +7,11 @@
     <img src="https://komarev.com/ghpvc/?username=NBAkiranandan&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
   </a>
 </p>
+<p align="center">
+  <a href="https://akiranandan-portfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/🚀_View_Live_Portfolio-00C896?style=for-the-badge" alt="Live Portfolio" />
+  </a>
+</p>
 
 ---
 
