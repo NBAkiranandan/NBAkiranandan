@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Akira 👋</h1>
+<h1 align="center">Hi, I'm Akiranandan 👋</h1>
 
 <h3 align="center">Developer | Problem Solver | Building Things That Matter</h3>
 
